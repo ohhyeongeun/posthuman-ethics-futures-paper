@@ -13,7 +13,7 @@
 
 검증된 기반 문헌(총 23편)은 다섯 기둥으로 구성된다: (1) 의식과 인식론(Chalmers 1995, Nagel 1974, Dennett 1991, Tononi et al. 2016 및 Fleming et al. 2023 IIT 논쟁), (2) 신비주의를 배제한 양자해석(Bell 1964, Everett 1957, Bohm 1952), (3) 기분·인지·유전자 편집 생명윤리(Savulescu 2001, Sandel 2007, Buchanan 2011, President's Council on Bioethics 2003, WHO 2021), (4) AI 인격성과 도덕적 지위(Singer 1981, Bostrom 2014, Bryson 2010, Coeckelbergh 2010, Gunkel 2018, EU AI Act 2024), (5) 문화유산 보존 대 기술적 재구성(UNESCO 1972, ICOMOS 나라 문서 1994).
 
-두 가지 핵심 불확실성 축(**도덕적 지위 경계**: 인간중심/배타적 vs 다원적/감응력 포용적, **기술 개입 태도**: 예방적 유산 보존 vs 급진적 재구성/증강)을 교차하여 도출한 4개 시나리오를 재현 가능한 Python 민감도 모델(`simulations/verify_model.py`, Dirichlet $N=10{,}000$, seed `20261219`)로 평가한 결과, 모든 기준에서 단일 시나리오가 절대 우위를 점하지 않았다. 기준 가중치(엔트로피 균형도 `0.9975`) 하에서 **S3: Garden of Plural Selves**(점수 `0.7778`, 승률 `77.98%`, $\sigma=0.0330$)가 가장 높은 강건성을 보였으며, **S4: Synthetic Diaspora**(`0.7012`, `21.93%`), **S1: Fortress Steward**(`0.4960`, `0.09%`), **S2: Promethean Guild**(`0.4470`, `0.00%`) 순으로 나타났다.
+두 가지 핵심 불확실성 축(**도덕적 지위 경계**: 인간중심/배타적 vs 다원적/감응력 포용적, **기술 개입 태도**: 예방적 유산 보존 vs 급진적 재구성/증강)을 교차하여 도출한 4개 시나리오를 재현 가능한 Python 민감도 모델(`simulations/verify_model.py`, Dirichlet $N=10{,}000$, seed `20261219`)로 평가한 결과, 모든 기준에서 단일 시나리오가 절대 우위를 점하지 않았다. 기준 가중치(엔트로피 균형도 `0.9975`) 하에서 **S3: Garden of Plural Selves**(점수 `0.7778`, 저자 예시 루브릭 기준 가중치 민감도 승률 `77.98%`, $\sigma=0.0330$)가 가장 높은 강건성을 보였으며 (단, 이는 현실 시나리오의 바람직성에 대한 경험적 확률이 아닌 입력 점수표의 가중치 민감도 속성임), **S4: Synthetic Diaspora**(`0.7012`, `21.93%`), **S1: Fortress Steward**(`0.4960`, `0.09%`), **S2: Promethean Guild**(`0.4470`, `0.00%`) 순으로 나타났다.
 
 ---
 
@@ -43,7 +43,7 @@ Popular and speculative writings about posthuman futures frequently blend empiri
 | **S3: Garden of Plural Selves** | Pluralistic | Precautionary Heritage | `0.7778` | `0.7798` | `0.0330` | Slower coordination overhead |
 | **S4: Synthetic Diaspora** | Pluralistic | Radical Remodeling | `0.7012` | `0.2193` | `0.0828` | Heritage erosion & echo chambers |
 
-*Reproduced via `python3 simulations/verify_model.py` (`weight_entropy_balance = 0.9975`, Dirichlet $\alpha=1.0$, $N=10{,}000$, seed `20261219`).*
+*Reproduced via `python3 simulations/verify_model.py` (`weight_entropy_balance = 0.9975`, Dirichlet $\alpha=1.0$, $N=10{,}000$, seed `20261219`). Note: The `77.98%` Dirichlet win probability is strictly a weight-sensitivity property of the author's illustrative scoring matrix, not an empirical probability of scenario desirability. IIT's scientific status remains actively debated with both published defenses and critiques. Any companion Lean 4 formalization certifies **internal logical invariants** only, not external empirical validity.*
 
 ## 4. AI-Assistance Disclosure
 
