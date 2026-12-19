@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this working paper or its analysis code, please cite it using the metadata below."
+title: "Posthuman Ethics and Speculative Governance: A Futures-Studies Analysis of Consciousness, Bioenhancement, AI Moral Status, and Heritage"
+type: software
+authors:
+  - family-names: "Oh"
+    given-names: "Hyeon-Geun"
+    affiliation: "Department of Cadastral Science, Cheongju University, Cheongju, Republic of Korea"
+    orcid: "https://orcid.org/0009-0007-6327-2520"
+version: "0.1.0"
+date-released: "2026-12-19"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ohhyeongeun/posthuman-ethics-futures-paper"
+keywords:
+  - "futures studies"
+  - "posthuman ethics"
+  - "consciousness"
+  - "bioenhancement"
+  - "AI moral status"
+  - "cultural heritage"
+  - "scenario analysis"
