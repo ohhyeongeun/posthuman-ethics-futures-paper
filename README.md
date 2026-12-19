@@ -1,5 +1,9 @@
 # Posthuman Ethics & Speculative Governance (`v0.1.0`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418488.svg)](https://doi.org/10.5281/zenodo.25418488)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![Paper: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Figures-CC--BY--4.0-lightgrey.svg)](LICENSE)
+
 An academic working paper repository examining posthuman consciousness, bioenhancement, AI moral status, and cultural heritage preservation through a strict **futures-studies epistemic boundary** (Voros Futures Cone, Schoemaker $2\times2$ scenario matrix, and reproducible sensitivity modeling).
 
 > **한국어 안내:** 이 저장소는 검증된 철학·과학·정책 문헌과 미래학적 시나리오 분석을 엄격히 구분하는 연구노트(working paper) 및 재현 코드 모음입니다. 허구적 시간여행자 주장, 오컬트, 문자 그대로의 예언 등은 일절 사실로 다루지 않으며, 오직 가상 시나리오로만 분석합니다.
@@ -52,6 +56,22 @@ Baseline model output (`weight_entropy_balance = 0.9975`, Dirichlet $N=10{,}000$
 - `S4_Synthetic_Diaspora`: `0.7012` (win prob `0.2193`, $\sigma = 0.0828$)
 - `S1_Fortress_Steward`: `0.4960` (win prob `0.0009`, $\sigma = 0.0866$)
 - `S2_Promethean_Guild`: `0.4470` (win prob `0.0000`, $\sigma = 0.0829$)
+
+## How to Cite
+
+> Oh, H.-G. (2026). *Posthuman Ethics and Speculative Governance: A Futures-Studies Analysis of Consciousness, Bioenhancement, AI Moral Status, and Heritage* (Version v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25418488
+
+```bibtex
+@software{oh2026posthumanethics,
+  author       = {Oh, Hyeon-Geun},
+  title        = {Posthuman Ethics and Speculative Governance: A Futures-Studies Analysis of Consciousness, Bioenhancement, AI Moral Status, and Heritage},
+  year         = {2026},
+  version      = {v0.1.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25418488},
+  url          = {https://doi.org/10.5281/zenodo.25418488}
+}
+```
 
 ## Dual License & AI-Assistance Disclosure
 
