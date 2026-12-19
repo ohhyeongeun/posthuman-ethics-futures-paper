@@ -57,3 +57,11 @@ Baseline model output (`weight_entropy_balance = 0.9975`, Dirichlet $N=10{,}000$
 
 - **Dual Licensing:** Written manuscript, documentation, tables, and figures (`paper/`, `PAPER.md`, `README.md`, `submission/`) are licensed under **CC-BY-4.0**. Simulation and verification code (`simulations/`) is licensed under the **MIT License**. See [`LICENSE`](LICENSE) for details. (`CITATION.cff` specifies `license: "CC-BY-4.0"` as a single SPDX string for the scholarly work.)
 - **AI-Assistance Disclosure:** Large-language-model assistance was used for literature cross-checking, LaTeX formatting, structural editing, and drafting the reproducible Python verification script. Conceptual design, epistemic boundary enforcement, citation verification, and final responsibility remain solely with Hyeon-Geun Oh (`오현근`).
+
+## Formal Verification (Lean 4)
+
+Core social-choice, weight-simplex normalization, and scenario dominance invariants of `simulations/verify_model.py` are formally verified in pure Lean 4 core (`leanprover/lean4:v4.37.1`, zero Mathlib dependency, zero `sorry`, zero custom `axiom`):
+
+- File: [`Formalization/PosthumanEthicsInvariants.lean`](Formalization/PosthumanEthicsInvariants.lean)
+- Key theorems: exact baseline weight normalization (`baselineWeights_normalized`), convex-combination bounds (`weightedScore_bounds`), Pareto expected-utility monotonicity over any simplex weight vector (`dot_mono_scores`), exact baseline scores and `S3_Garden_of_Plural_Selves` top rank (`baseline_exact_scores`, `s3_ranks_first_baseline`), universal non-dominance across criteria (`no_universal_dominator`), and Dirichlet win-count bounds (`win_count_le_total`).
+- Verify locally: `lean Formalization/PosthumanEthicsInvariants.lean`
