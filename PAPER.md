@@ -1,7 +1,7 @@
 # Posthuman Ethics and Speculative Governance: A Futures-Studies Analysis of Consciousness, Bioenhancement, AI Moral Status, and Cultural Heritage
 
 **Author:** Hyeon-Geun Oh (`오현근`)  
-**Affiliation:** Department of Cadastral Science, Cheongju University, Cheongju, Republic of Korea  
+**Affiliation:** Department of Land Management, College of Humanities and Social Sciences, Cheongju University, Cheongju, Republic of Korea  
 **ORCID:** https://orcid.org/0009-0007-6327-2520  
 **Version:** `0.1.0` | **Date:** `2026-12-19` | **License:** `CC-BY-4.0` (paper & figures) / `MIT` (code)
 

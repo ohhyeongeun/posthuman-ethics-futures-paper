@@ -1,7 +1,7 @@
 # Preprint Submission Checklist (`v0.1.0`)
 
 **Manuscript:** *Posthuman Ethics and Speculative Governance: A Futures-Studies Analysis of Consciousness, Bioenhancement, AI Moral Status, and Cultural Heritage*  
-**Author:** Hyeon-Geun Oh (`오현근`), Department of Cadastral Science, Cheongju University  
+**Author:** Hyeon-Geun Oh (`오현근`), Department of Land Management, College of Humanities and Social Sciences, Cheongju University  
 **ORCID:** `https://orcid.org/0009-0007-6327-2520`  
 **Target Date:** `2026-12-19`
 
