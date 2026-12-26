@@ -45,9 +45,15 @@ Popular and speculative writings about posthuman futures frequently blend empiri
 
 *Reproduced via `python3 simulations/verify_model.py` (`weight_entropy_balance = 0.9975`, Dirichlet $\alpha=1.0$, $N=10{,}000$, seed `20261219`). Note: The `77.98%` Dirichlet win probability is strictly a weight-sensitivity property of the author's illustrative scoring matrix, not an empirical probability of scenario desirability. IIT's scientific status remains actively debated with both published defenses and critiques. Any companion Lean 4 formalization certifies **internal logical invariants** only, not external empirical validity.*
 
+## Conclusion
+
+Two uncertainties, who counts morally and how far technology may intervene, were enough to separate four governance regimes. With the author's rubric, *Garden of Plural Selves* led in 77.98% of the sampled weightings and *Synthetic Diaspora* in 21.93%, so the ranking depends on how the criteria are weighted. The result describes this scoring matrix and not the desirability of real futures. Having several independent panels score the same criteria would show how much of the lead belongs to the author's judgment.
+
 ## 4. AI-Assistance Disclosure
 
 Large-language-model assistance was used to support literature cross-checking, LaTeX formatting, structural editing, and drafting the reproducible Python verification script. All epistemic boundaries, bibliographic verification decisions, conceptual framing, and final editorial responsibility rest solely with Hyeon-Geun Oh (`오현근`).
+
+In the revision of 26 December 2026, Claude (Anthropic) was used to check the bibliographic records against Crossref, to compile the Lean file (Lean 4.37.1, exit code 0), and to draft the added source notes and conclusion.
 
 ## Full Manuscript
 

@@ -24,6 +24,8 @@
 
 \date{}
 
+\setlength{\emergencystretch}{3em}
+\usepackage{graphicx}
 \begin{document}
 \maketitle
 
@@ -81,7 +83,7 @@ To analyze speculative posthuman concepts without collapsing into prediction or 
     \item \emph{Axis 1 --- Moral-Status Boundary:} Anthropocentric/Exclusionary (rights restricted to unmodified or biological humans) vs.\ Pluralistic/Sentience-Inclusive (graduated moral standing extended across biological, modified, and potentially artificial entities where credible indicators warrant precaution).
     \item \emph{Axis 2 --- Technological Intervention Posture:} Precautionary Heritage Preservation (prioritizing continuity, reversibility, and cultural authenticity) vs.\ Radical Remodeling/Augmentation (prioritizing open-ended cognitive, affective, and structural redesign).
   \end{itemize}
-  \item \textbf{Reproducible Multi-Criteria Sensitivity Analysis:} To stress-test normative resilience without claiming empirical precision, \texttt{simulations/verify\_model.py} encodes transparent $[0,1]$ rubric scores across five governance criteria---epistemic openness ($w=0.22$), heritage continuity ($w=0.18$), rights inclusivity ($w=0.22$), technological resilience ($w=0.18$), and anti-coercion safeguards ($w=0.20$)---and runs a Monte Carlo Dirichlet sensitivity analysis ($N=10{,}000$ draws, concentration $\alpha=1.0$, fixed seed \texttt{20261219}) across the weight simplex.
+  \item \textbf{Reproducible Multi-Criteria Sensitivity Analysis:} To stress-test normative resilience without claiming empirical precision, \texttt{simulations/\allowbreak{}verify\_\allowbreak{}model.\allowbreak{}py} encodes transparent $[0,1]$ rubric scores across five governance criteria---epistemic openness ($w=0.22$), heritage continuity ($w=0.18$), rights inclusivity ($w=0.22$), technological resilience ($w=0.18$), and anti-coercion safeguards ($w=0.20$)---and runs a Monte Carlo Dirichlet sensitivity analysis ($N=10{,}000$ draws, concentration $\alpha=1.0$, fixed seed \texttt{20261219}) across the weight simplex.
 \end{enumerate}
 
 \section{Structured 2x2 Scenario Matrix}
@@ -90,7 +92,7 @@ Table~\ref{tab:scenarios} summarizes the four hypothetical scenarios derived fro
 
 \begin{table}[htbp]
 \centering
-\caption{Summary of the Four Exploratory Posthuman Governance Scenarios}
+\caption{Summary of the Four Exploratory Posthuman Governance Scenarios. Source: author's scenario construction.}
 \label{tab:scenarios}
 \small
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
@@ -119,15 +121,16 @@ In \textbf{S4 (Synthetic Diaspora)}, radical augmentation proceeds alongside bro
 
 \section{Quantitative Scenario-Scoring and Sensitivity Results}
 \label{sec:results}
-All numerical results in this section are reproduced deterministically by executing \texttt{python3 simulations/verify\_model.py} and validated by five unit tests via \texttt{pytest -v simulations/verify\_model.py}. Note that input rubric scores reflect structured analytical judgments rather than empirical measurements; the model tests whether rankings persist under uncertainty over criterion weights.
+All numerical results in this section are reproduced deterministically by executing \texttt{python3 simulations/\allowbreak{}verify\_\allowbreak{}model.\allowbreak{}py} and validated by five unit tests via \texttt{pytest -v simulations/\allowbreak{}verify\_\allowbreak{}model.\allowbreak{}py}. Note that input rubric scores reflect structured analytical judgments rather than empirical measurements; the model tests whether rankings persist under uncertainty over criterion weights.
 
 Table~\ref{tab:scores} reports the rubric matrix and model outputs. The baseline weight vector yields a normalized Shannon entropy balance of $0.9975$ (near-uniform weighting across the five criteria). Under baseline weights, \textbf{S3 (Garden of Plural Selves)} ranks first ($0.7778$), followed by \textbf{S4 (Synthetic Diaspora)} ($0.7012$), \textbf{S1 (Fortress Steward)} ($0.4960$), and \textbf{S2 (Promethean Guild)} ($0.4470$).
 
 \begin{table}[htbp]
 \centering
-\caption{Criterion Rubric Scores, Baseline Weighted Totals, and Dirichlet Sensitivity ($N=10{,}000$, $\alpha=1.0$, seed \texttt{20261219})}
+\caption{Criterion Rubric Scores, Baseline Weighted Totals, and Dirichlet Sensitivity ($N=10{,}000$, $\alpha=1.0$, seed \texttt{20261219}). Source: author's scenario construction.}
 \label{tab:scores}
 \small
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccc}
 \toprule
 \textbf{Criterion / Metric} & \textbf{S1: Fortress} & \textbf{S2: Promethean} & \textbf{S3: Garden} & \textbf{S4: Diaspora} \\
@@ -143,7 +146,7 @@ Anti-coercion safeguard ($w=0.20$)   & 0.55 & 0.30 & 0.80 & 0.52 \\
 Dirichlet win probability            & 0.0009 & 0.0000 & 0.7798 & 0.2193 \\
 Dirichlet score std.\ dev.\ ($\sigma$) & 0.0866 & 0.0829 & 0.0330 & 0.0828 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 Two analytical findings stand out. First, \textbf{no single scenario universally dominates}: S1 peaks on heritage continuity ($0.90$), whereas S4 peaks on epistemic openness ($0.82$), rights inclusivity ($0.88$), and technological resilience ($0.86$), and S3 peaks on anti-coercion safeguards ($0.80$). Second, S3 exhibits by far the lowest variance across randomized weight priorities ($\sigma = 0.0330$), winning $77.98\%$ of simplex draws; crucially, this figure reflects a \emph{weight-sensitivity property of the author's illustrative rubric matrix} rather than an empirical probability of governance desirability, while S4 captures $21.93\%$ of draws---principally when stakeholders heavily prioritize openness and technological resilience over heritage continuity and anti-coercion protections. S1 wins only $0.09\%$ of draws (extreme heritage-only weighting), and S2 wins $0.00\%$.
@@ -156,10 +159,15 @@ Because no consensus test for phenomenal consciousness currently exists \citep{c
   \item \textbf{Adaptive Heritage Charters:} Apply the contextual authenticity principle of the \citet{icomos1994} to emerging digital and biomedical domains, documenting provenance and reversibility so that future communities can distinguish authentic continuity from unexamined remodeling.
 \end{enumerate}
 
+\section{Conclusion}
+Two uncertainties, who counts morally and how far technology may intervene, were enough to separate four governance regimes. With the author's rubric, \emph{Garden of Plural Selves} led in 77.98\% of the sampled weightings and \emph{Synthetic Diaspora} in 21.93\%, so the ranking depends on how the criteria are weighted. The result describes this scoring matrix and not the desirability of real futures. Having several independent panels score the same criteria would show how much of the lead belongs to the author's judgment.
+
 \section{Limitations and AI-Assistance Disclosure}
 \paragraph{Limitations.} This working paper is a conceptual and methodological synthesis rather than an empirical survey or legal opinion. The rubric scores in Section~\ref{sec:results} encode transparent value judgments by the author to illustrate sensitivity mechanics; alternative stakeholder panels assigning different rubric inputs would shift win probabilities accordingly. Likewise, the repository's Lean~4 formalization proves internal discrete-model invariants only and does not confer external empirical validity. Furthermore, speculative scenarios deliberately exclude literal supernatural, occult, or time-traveler claims as outside verifiable scholarly scope.
 
 \paragraph{AI-Assistance Disclosure.} In accordance with emerging academic transparency norms, large-language-model assistance was used during manuscript preparation to support literature cross-checking, LaTeX formatting, structural editing, and drafting of the reproducible Python verification script. All epistemic boundaries, bibliographic verification decisions, conceptual framing, and final editorial responsibility rest solely with the human author, Hyeon-Geun Oh.
+
+\medskip\noindent In the revision of 26 December 2026, Claude (Anthropic) was used to check the bibliographic records against Crossref, to compile the Lean file (Lean 4.37.1, exit code 0), and to draft the added source notes and conclusion.
 
 \bibliographystyle{plainnat}
 \bibliography{references}
