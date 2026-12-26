@@ -85,3 +85,7 @@ Core social-choice, weight-simplex normalization, and scenario dominance invaria
 - File: [`Formalization/PosthumanEthicsInvariants.lean`](Formalization/PosthumanEthicsInvariants.lean)
 - Key theorems: exact baseline weight normalization (`baselineWeights_normalized`), convex-combination bounds (`weightedScore_bounds`), Pareto expected-utility monotonicity over any simplex weight vector (`dot_mono_scores`), exact baseline scores and `S3_Garden_of_Plural_Selves` top rank (`baseline_exact_scores`, `s3_ranks_first_baseline`), universal non-dominance across criteria (`no_universal_dominator`), and Dirichlet win-count bounds (`win_count_le_total`).
 - Verify locally: `lean Formalization/PosthumanEthicsInvariants.lean`
+
+---
+
+**중국어판 / 中文译本:** [PDF](paper/paper.zh.pdf) · [LaTeX](paper/paper.zh.tex) — 내용이 다르면 영어판을 따릅니다. 内容如有出入，以英文版为准。
